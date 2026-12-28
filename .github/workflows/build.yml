@@ -38,7 +38,7 @@ jobs:
         shell: bash
 
       - name: docker-config
-        uses: containerbase/internal-tools@a5f852fee4464d2b766f352ac228e169ae8b38d4 # v5.6.14
+        uses: containerbase/internal-tools@8291fc95904451a85e63c728e1cd058218398901 # v5.6.18
         with:
           command: docker-config
 
